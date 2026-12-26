@@ -153,28 +153,23 @@ Provides browser-based profile preferences and in-app notification settings.
 
 ### Product Management
 
-![Product Management](<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/8ece96ab-1ed2-4037-a6d8-ad303f36b4b5" />
-)
+<img width="959" height="476" alt="Product Management" src="https://github.com/user-attachments/assets/8ece96ab-1ed2-4037-a6d8-ad303f36b4b5" />
 
 ### Product Tracking
 
-![Product Tracking](<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/5edebf9a-9e01-4772-9f44-1cbf04a46df3" />
-)
+<img width="959" height="473" alt="Product Tracking" src="https://github.com/user-attachments/assets/5edebf9a-9e01-4772-9f44-1cbf04a46df3" />
 
 ### QR Code Generator
 
-![QR Code Generator](<img width="959" height="477" alt="image" src="https://github.com/user-attachments/assets/74eda985-3186-4c0f-a1dd-69c101a27faa" />
-)
+<img width="959" height="477" alt="QR Code Generator" src="https://github.com/user-attachments/assets/74eda985-3186-4c0f-a1dd-69c101a27faa" />
 
 ### Blockchain Verification
 
-![Blockchain Verification](<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/bebf6d4c-a421-4360-9ef1-59982bbf6190" />
-)
+<img width="959" height="476" alt="Blockchain Verification" src="https://github.com/user-attachments/assets/bebf6d4c-a421-4360-9ef1-59982bbf6190" />
 
 ### Public Traceability Page
 
-![Public Traceability](<img width="959" height="470" alt="image" src="https://github.com/user-attachments/assets/51243488-5e0b-4092-a172-31da397bc44f" />
-)
+<img width="959" height="470" alt="Public Traceability" src="https://github.com/user-attachments/assets/51243488-5e0b-4092-a172-31da397bc44f" />
 
 ---
 
@@ -205,15 +200,15 @@ TraceFarm uses a three-layer architecture consisting of a frontend application, 
 Admin / Product Operator
           |
           v
-    React Frontend
+   React Frontend
           |
           v
-    Express Backend
+   Express Backend
           |
      -----+-----
      |         |
      v         v
- PostgreSQL  Solana Devnet
+PostgreSQL  Solana Devnet
      |         |
      -----+-----
           |
@@ -221,10 +216,10 @@ Admin / Product Operator
   Verification Evidence
           |
           v
- Public Traceability Page
+Public Traceability Page
           |
           v
-       Consumer
+      Consumer
 ```
 
 ---
@@ -364,6 +359,7 @@ Configure the required environment variables:
 DATABASE_URL=your_postgresql_connection_string
 PORT=5000
 SOLANA_NETWORK=devnet
+```
 
 ### 5. Start the Backend
 
@@ -410,6 +406,7 @@ TraceFarm | Blockchain-Based Agricultural Traceability | Dev3pack Hackathon 2026
 ## 🗺️ Project Roadmap
 
 ### Phase 1 — Core Platform
+
 - [x] Dashboard
 - [x] Product management
 - [x] Product tracking
@@ -417,11 +414,13 @@ TraceFarm | Blockchain-Based Agricultural Traceability | Dev3pack Hackathon 2026
 - [x] Public traceability pages
 
 ### Phase 2 — Blockchain Integration
+
 - [x] Solana Devnet integration
 - [x] Blockchain verification evidence
 - [x] Transaction verification
 
 ### Phase 3 — Platform Improvement
+
 - [ ] Role-based authentication
 - [ ] Enhanced supply chain analytics
 - [ ] Improved verification workflow
@@ -429,6 +428,7 @@ TraceFarm | Blockchain-Based Agricultural Traceability | Dev3pack Hackathon 2026
 - [ ] Expanded documentation and testing
 
 ### Phase 4 — Future Development
+
 - [ ] Multi-stakeholder collaboration
 - [ ] Advanced product journey visualization
 - [ ] Mainnet readiness assessment
@@ -471,7 +471,6 @@ Project Developer — TraceFarm
 
 ## 📄 Project Status
 
-
 TraceFarm is an actively developed prototype.
 
 The application is currently designed for demonstration and development purposes using Solana Devnet.
@@ -493,5 +492,3 @@ See the [LICENSE](LICENSE) file for details.
 Built with React, PostgreSQL, and Solana.
 
 </div>
-
-🌱 **TraceFarm — Bringing Transparency from Farm to Table.**
