@@ -1,6 +1,8 @@
 <div align="center">
 
-  <img src="docs/logo.png" alt="TraceFarm Logo" width="180" />
+<p align="center">
+  <img src="logo.png" width="200" alt="TraceFarm Logo">
+</p>
 
   <h1>🌱 TraceFarm</h1>
 
@@ -149,11 +151,11 @@ Provides browser-based profile preferences and in-app notification settings.
 
 ### Dashboard
 
-![TraceFarm Dashboard](docs/screenshots/dashboard.png)
+<img width="959" height="476" alt="Product Management" src="https://github.com/user-attachments/assets/8ece96ab-1ed2-4037-a6d8-ad303f36b4b5" />
 
 ### Product Management
 
-<img width="959" height="476" alt="Product Management" src="https://github.com/user-attachments/assets/8ece96ab-1ed2-4037-a6d8-ad303f36b4b5" />
+<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/fa8cfa30-29bd-40f2-8b0d-01b9a31ec522" />
 
 ### Product Tracking
 
